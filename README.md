@@ -22,6 +22,14 @@
 
 ---
 
+## Preview
+
+<p align="center">
+  <img src="assets/kuber-x-preview.jpg" alt="Kuber X Dashboard Preview" width="900" />
+</p>
+
+---
+
 ## Why Kuber X?
 
 Indian business owners shouldn't have to choose between **expensive legacy ERPs** and **basic billing apps that lack real accounting**.

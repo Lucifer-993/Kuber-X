@@ -76,6 +76,20 @@
       color: var(--muted);
       font-size: 1.08rem;
     }
+    .preview-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 10px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 32px rgba(212, 175, 55, 0.14);
+      margin: 0 auto 44px;
+      max-width: 960px;
+    }
+    .preview-box img {
+      width: 100%;
+      border-radius: 12px;
+      display: block;
+    }
     .pillars {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
@@ -144,6 +158,10 @@
       POS, Manufacturing &amp; Payroll suite — built offline-first for maximum speed,
       CA-grade integrity, and honest pricing with zero hidden cloud lock-in.
     </p>
+
+    <div class="preview-box">
+      <img src="assets/kuber-x-preview.jpg" alt="Kuber X Dashboard Preview" />
+    </div>
 
     <section class="pillars">
       <div class="card">
