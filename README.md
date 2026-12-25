@@ -34,7 +34,7 @@ Indian business owners shouldn't have to choose between **expensive legacy ERPs*
 | **Smart Accounting & ERP** | True double-entry engine (`Debits == Credits`), GST billing, inventory, godowns, BOM manufacturing & payroll in one suite. |
 | **Secure & Reliable** | 100% offline-first local database, automated backups, period lock, RBAC & Companies Act Sec 128 SHA-256 tamper-evident audit trail. |
 | **Modern Technology** | Clean Light & Dark glass UI, 15 customizable invoice themes, drag-and-drop designer, Code128 barcodes, dynamic UPI QR & WhatsApp sharing. |
-| **Sanatan Values** | Honest pricing, zero hidden renewal traps, built for *Shubh-Labh* — empowering Indian traders, wholesalers, manufacturers & CAs. |
+| **Sanatan Values** | Honest pricing, transparent straightforward renewal terms, built for *Shubh-Labh* — empowering Indian traders, wholesalers, manufacturers & CAs. |
 
 ---
 
@@ -54,7 +54,7 @@ Indian business owners shouldn't have to choose between **expensive legacy ERPs*
 
 ## Market Comparison Preview
 
-| App | Starting Paid Cost | Offline Accounting Depth | Hidden Renewal / Limits |
+| App | Starting Paid Cost | Offline Accounting Depth | Renewal & Plan Notes |
 | :--- | :--- | :--- | :--- |
 | **TallyPrime Silver** | ₹8,100/yr *(+18% GST)* | High | Lifetime ₹22,500 + TSS ₹4,500/yr |
 | **Zoho Books Standard** | ₹8,988/yr *(+18% GST)* | High (Cloud only) | Invoice & user caps per tier |
@@ -62,7 +62,9 @@ Indian business owners shouldn't have to choose between **expensive legacy ERPs*
 | **Marg ERP** | ₹5,550–₹26,000 *(+18% GST)* | High (Pharma focus) | ARC ₹2,400–₹19,100/yr after Yr 1 |
 | **Vyapar Combo** | ₹4,399–₹4,799/yr *(+GST)* | Partial | E-Way & company limits on Silver |
 | **myBillBook Pro** | ₹3,990/yr *(+GST)* | Partial | Multi-user requires Pro Max |
-| **Kuber X** | **Coming Soon — Honest Flat Pricing** | **Full Double-Entry + Sec 128 Audit** | **No Hidden Cloud Lock-In** |
+| **Kuber X** | **Coming Soon — Honest Flat Pricing** | **Full Double-Entry + Sec 128 Audit** | **Offline-First, No Mandatory Cloud Lock-In** |
+
+> **Disclaimer Notice:** The pricing and feature details shown above are compiled strictly from openly/publicly available market information for general reference and comparison purposes only. They are indicative estimates — **not** guaranteed to be 100% accurate, complete, or up to date, and **not** a commitment, official quote, or authentication by the respective companies or the repository admin. Actual pricing, plans, discounts, renewal terms, and applicable GST may change at any time — please verify directly on each provider's official website. *TallyPrime, Zoho Books, BUSY, Marg ERP, Vyapar, and myBillBook* are trademarks of their respective owners. **Kuber X** is not affiliated with, sponsored by, or endorsed by any of them.
 
 ---
 
